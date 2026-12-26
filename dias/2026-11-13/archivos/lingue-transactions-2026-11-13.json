@@ -1,0 +1,13 @@
+{
+ "asOf": "2026-11-13",
+ "transactions": [
+  {
+   "account": "LT88010",
+   "symbol": "AAPL",
+   "side": "SELL",
+   "quantity": 20,
+   "price": 228.3035,
+   "currency": "USD"
+  }
+ ]
+}

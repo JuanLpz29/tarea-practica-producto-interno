@@ -1,0 +1,13 @@
+{
+ "asOf": "2026-11-09",
+ "transactions": [
+  {
+   "account": "LT88022",
+   "symbol": "KO",
+   "side": "BUY",
+   "quantity": 40,
+   "price": 69.767,
+   "currency": "USD"
+  }
+ ]
+}

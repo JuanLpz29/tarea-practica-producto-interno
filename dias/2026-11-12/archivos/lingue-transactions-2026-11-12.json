@@ -1,0 +1,13 @@
+{
+ "asOf": "2026-11-12",
+ "transactions": [
+  {
+   "account": "LT88022",
+   "symbol": "SPY",
+   "side": "SELL",
+   "quantity": 6,
+   "price": 613.2455,
+   "currency": "USD"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "asOf": "2026-11-10",
+ "transactions": [
+  {
+   "account": "LT88010",
+   "symbol": "VOO",
+   "side": "BUY",
+   "quantity": 5,
+   "price": 555.5512,
+   "currency": "USD"
+  }
+ ]
+}

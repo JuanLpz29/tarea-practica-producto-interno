@@ -1,0 +1,7 @@
+banco,pais,tipo,nombre_archivo,hora_limite
+alerce,CL,posiciones,ALERCE_POS_AAAAMMDD.csv,08:30
+alerce,CL,movimientos,ALERCE_MOV_AAAAMMDD.csv,08:30
+callecalle,CL,posiciones,CC_posiciones_DD-MM-AAAA.csv,09:00
+callecalle,CL,movimientos,CC_movimientos_DD-MM-AAAA.csv,09:00
+lingue,US,posiciones,lingue-positions-AAAA-MM-DD.json,07:30
+lingue,US,movimientos,lingue-transactions-AAAA-MM-DD.json,07:30

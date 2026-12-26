@@ -1,0 +1,47 @@
+{
+ "asOf": "2026-11-12",
+ "positions": [
+  {
+   "account": "LT88010",
+   "symbol": "AAPL",
+   "units": 120,
+   "price": 229.6772,
+   "currency": "USD"
+  },
+  {
+   "account": "LT88010",
+   "symbol": "MSFT",
+   "units": 40,
+   "price": 452.0204,
+   "currency": "USD"
+  },
+  {
+   "account": "LT88010",
+   "symbol": "VOO",
+   "units": 70,
+   "price": 560.826,
+   "currency": "USD"
+  },
+  {
+   "account": "LT88022",
+   "symbol": "SPY",
+   "units": 24,
+   "price": 613.2455,
+   "currency": "USD"
+  },
+  {
+   "account": "LT88022",
+   "symbol": "AAPL",
+   "units": 75,
+   "price": 229.6772,
+   "currency": "USD"
+  },
+  {
+   "account": "LT88022",
+   "symbol": "KO",
+   "units": 250,
+   "price": 69.8416,
+   "currency": "USD"
+  }
+ ]
+}
