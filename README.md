@@ -65,7 +65,7 @@ Los supuestos detrás de estas reglas están en [`decisiones.md`](decisiones.md#
 
 ## Cómo usé la IA
 
-Usé Claude (Claude Code) para escribir el código y las pruebas, y para discutir los casos dudosos. Las decisiones son mías. `decisiones.md` se redactó con ayuda de IA a partir de ellas.
+Usé Claude, con su herramienta de proyectos (para trabajar con hilos), para escribir el código y las pruebas, y para discutir los casos dudosos. Las decisiones son mías. `decisiones.md` se redactó con ayuda de IA a partir de ellas.
 
 Dos momentos en que corregí lo que propuso:
 
