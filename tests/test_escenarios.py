@@ -11,7 +11,7 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ))
-from procesar import procesar_dia  # noqa: E402
+from control.dia import procesar_dia  # noqa: E402
 
 LUNES = "2026-11-16"  # día inventado, posterior a los cinco de la tarea
 ALERCE_16 = """Fecha;Cuenta;Nemotécnico;Cantidad;Precio;Moneda

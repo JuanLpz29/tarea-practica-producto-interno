@@ -18,15 +18,30 @@ Para un día nuevo, deja su carpeta en `dias/` y procésala. Los días van en or
 
 ## Cómo está armado
 
-| Archivo | Qué hace |
-|---|---|
-| `procesar.py` | Sigue el recorrido completo de un día |
-| `procesar_todos.py` | Repite lo anterior para cada carpeta de `dias/`, en orden |
-| `lectores.py` | Un lector por banco. Si el formato no es el conocido, no adivina |
-| `reglas.py` | Decide si las posiciones son confiables |
-| `memoria.py` | Guarda lo de cada día en `salida/memoria/` y lee solo los anteriores |
-| `vista.py` | Genera la página de back office |
-| `feriados.csv` | Feriados por país |
+Los dos comandos están en la raíz y la lógica en tres carpetas:
+
+```
+procesar.py             un día
+procesar_todos.py       todos los días, en orden
+lectores/               entiende el formato de cada banco
+    alerce.py
+    callecalle.py
+    lingue.py
+    comun.py            lo que comparten los tres
+control/                decide qué se puede usar
+    dia.py              recorrido completo de un día: empezar a leer por aquí
+    reglas.py           cuadre de cantidades y control de precios
+    memoria.py          lo que se recuerda entre días, en salida/memoria/
+    tablas.py           leer y escribir CSV
+vista/                  página de back office
+    pagina.py
+    estilo.css
+tests/                  escenarios completos
+archivos_esperados.csv  qué manda cada banco y hasta qué hora
+feriados.csv            feriados por país
+```
+
+Para agregar un banco: crear su lector, sumarlo a `LECTORES` en `lectores/__init__.py` y agregar sus archivos a `archivos_esperados.csv`.
 
 ## Cómo decide
 
@@ -45,6 +60,7 @@ Para un día nuevo, deja su carpeta en `dias/` y procésala. Los días van en or
 ## Límites conocidos
 
 - Back office no puede aprobar un archivo en `revisar` desde el programa: hay que recibir uno corregido.
+- Un banco nuevo no tiene historia, así que sus posiciones quedarían en `revisar`: falta una forma de aceptar su primer día.
 - Si llega una corrección de un día anterior, los días posteriores no se recalculan solos.
 - Los límites de 25% y 10% son un criterio inicial, no salen de datos históricos.
 
@@ -54,13 +70,23 @@ Usé Claude (Claude Code) para escribir el código y las pruebas, y para discuti
 
 También revisé como referencia la solución de un amigo. De ahí tomé el enfoque general de cuadrar posiciones con movimientos y guardar memoria por día; este código se escribió desde cero.
 
-**Un momento en que corregí lo que propuso: separar los comandos.** La IA puso el proceso de un día y el de todos en `procesar.py`, y se elegía con un argumento:
+Dos momentos en que corregí lo que propuso:
+
+**1. Separar los comandos.** La IA puso el proceso de un día y el de todos en `procesar.py`, y se elegía con un argumento:
 
 ```python
 opciones.add_argument("--todos", action="store_true", help="procesa todas las carpetas de dias/, en orden")
 ```
 
 Después de ver cómo lo organizaba mi amigo, pedí "procesar todos separado de procesar", porque prefiero tener cada cosa en su archivo. Ahora `procesar.py` hace un día y `procesar_todos.py` los recorre en orden.
+
+**2. Ordenar el código en carpetas.** La IA dejó todos los módulos sueltos en la raíz:
+
+```
+lectores.py  memoria.py  procesar.py  procesar_todos.py  reglas.py  vista.py
+```
+
+Le pedí: "necesito modularizar esto por favor armemos carpetas para que tenga un ORDEN". Ahora la raíz solo tiene los dos comandos, y cada carpeta tiene una responsabilidad.
 
 ## Tiempo y qué haría con más
 

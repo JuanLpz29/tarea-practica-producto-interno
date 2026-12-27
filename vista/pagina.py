@@ -1,6 +1,7 @@
 """Página para back office: cómo está cada banco y qué hay que hacer."""
 from datetime import date
 from html import escape
+from pathlib import Path
 
 NOMBRES = {
     "recibido": "Se puede usar",
@@ -11,22 +12,7 @@ NOMBRES = {
 }
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
 
-ESTILO = """
-body { font: 16px/1.5 system-ui, sans-serif; color: #1d2733; background: #f5f6f8; margin: 0; }
-main { max-width: 960px; margin: auto; padding: 24px 16px 48px; }
-h1 { margin: 0; font-size: 26px; } h2 { font-size: 19px; margin: 32px 0 10px; } h3 { margin: 0; font-size: 18px; }
-p { margin: 4px 0; } .suave { color: #566373; }
-.bancos { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-top: 20px; }
-.banco, .tarea, .caja { background: #fff; border: 1px solid #d8dde3; border-radius: 8px; padding: 14px 16px; }
-.banco { border-top-width: 5px; } .banco.bien { border-top-color: #23794a; }
-.banco.mal { border-top-color: #b3341f; } .banco.quieto { border-top-color: #7b8794; }
-.resumen { font-weight: 600; margin-bottom: 8px; }
-.bien .resumen { color: #1c6b40; } .mal .resumen { color: #a42d19; }
-.tarea { margin-bottom: 10px; } .tarea .accion { font-weight: 600; }
-.caja { overflow-x: auto; padding: 0; } table { border-collapse: collapse; width: 100%; font-size: 14px; }
-th, td { text-align: left; vertical-align: top; padding: 9px 12px; border-bottom: 1px solid #e6e9ed; }
-tr:last-child td { border-bottom: 0; } td.archivo { overflow-wrap: anywhere; min-width: 150px; }
-"""
+ESTILO = (Path(__file__).parent / "estilo.css").read_text(encoding="utf-8")
 
 
 def escribir_vista(salida, dia, esperados, estados, posiciones, pendientes):
@@ -35,7 +21,7 @@ def escribir_vista(salida, dia, esperados, estados, posiciones, pendientes):
     tarjetas = "".join(tarjeta(b, dia, estados, posiciones, pendientes) for b in bancos)
     html = f"""<!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Archivos de bancos, {dia:%d-%m-%Y}</title><style>{ESTILO}</style></head><body><main>
+<title>Archivos de bancos, {dia:%d-%m-%Y}</title><style>\n{ESTILO}</style></head><body><main>
 <h1>Archivos de bancos</h1><p class="suave">{DIAS[dia.weekday()].capitalize()} {dia:%d-%m-%Y}</p>
 <section class="bancos">{tarjetas}</section>
 <h2>Qué hacer hoy</h2>{tareas(problemas) or '<p>Nada pendiente con los archivos de hoy.</p>'}
