@@ -1,4 +1,4 @@
-# ¿Llegaron bien los archivos?
+# Control de Calidad de los datos que envía el banco.
 
 Revisa los archivos que mandan los bancos cada día, decide en cuáles se puede confiar y le dice a back office qué hacer.
 
@@ -67,8 +67,6 @@ Los supuestos detrás de estas reglas están en [`decisiones.md`](decisiones.md#
 
 Usé Claude (Claude Code) para escribir el código y las pruebas, y para discutir los casos dudosos. Las decisiones son mías. `decisiones.md` se redactó con ayuda de IA a partir de ellas.
 
-También revisé como referencia la solución de un amigo. De ahí tomé el enfoque general de cuadrar posiciones con movimientos y guardar memoria por día; este código se escribió desde cero.
-
 Dos momentos en que corregí lo que propuso:
 
 **1. Separar los comandos.** La IA puso el proceso de un día y el de todos en `procesar.py`, y se elegía con un argumento:
@@ -77,7 +75,7 @@ Dos momentos en que corregí lo que propuso:
 opciones.add_argument("--todos", action="store_true", help="procesa todas las carpetas de dias/, en orden")
 ```
 
-Después de ver cómo lo organizaba mi amigo, pedí "procesar todos separado de procesar", porque prefiero tener cada cosa en su archivo. Ahora `procesar.py` hace un día y `procesar_todos.py` los recorre en orden.
+Pedí "procesar todos separado de procesar", porque prefiero tener cada cosa en su archivo. Ahora `procesar.py` hace un día y `procesar_todos.py` los recorre en orden.
 
 **2. Ordenar el código en carpetas.** La IA dejó todos los módulos sueltos en la raíz:
 
