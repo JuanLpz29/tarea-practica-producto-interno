@@ -1,0 +1,278 @@
+{
+ "posiciones": [
+  {
+   "banco": "alerce",
+   "fecha": "2026-11-10",
+   "filas": [
+    {
+     "cuenta": "7001-1",
+     "instrumento": "COPEC",
+     "cantidad": "1600",
+     "precio": "6404.4376",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "7001-1",
+     "instrumento": "SQM-B",
+     "cantidad": "220",
+     "precio": "41447.8994",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "7001-1",
+     "instrumento": "CHILE",
+     "cantidad": "90000",
+     "precio": "130.215",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "7001-1",
+     "instrumento": "CENCOSUD",
+     "cantidad": "4000",
+     "precio": "2288.3542",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "7001-2",
+     "instrumento": "FALABELLA",
+     "cantidad": "3100",
+     "precio": "4129.2928",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "7001-2",
+     "instrumento": "CMPC",
+     "cantidad": "4500",
+     "precio": "1475.2496",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "7001-2",
+     "instrumento": "BSANTANDER",
+     "cantidad": "120000",
+     "precio": "57.6919",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "7001-2",
+     "instrumento": "ENELAM",
+     "cantidad": "25000",
+     "precio": "91.2839",
+     "moneda": "CLP"
+    }
+   ]
+  },
+  {
+   "banco": "alerce",
+   "fecha": "2026-11-11",
+   "filas": [
+    {
+     "cuenta": "7001-1",
+     "instrumento": "COPEC",
+     "cantidad": "1600",
+     "precio": "6370.9057",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "7001-1",
+     "instrumento": "SQM-B",
+     "cantidad": "220",
+     "precio": "40956.923",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "7001-1",
+     "instrumento": "CHILE",
+     "cantidad": "95000",
+     "precio": "128.5862",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "7001-1",
+     "instrumento": "CENCOSUD",
+     "cantidad": "4000",
+     "precio": "2337.1747",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "7001-2",
+     "instrumento": "FALABELLA",
+     "cantidad": "3100",
+     "precio": "4062.0696",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "7001-2",
+     "instrumento": "CMPC",
+     "cantidad": "4500",
+     "precio": "1491.0735",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "7001-2",
+     "instrumento": "BSANTANDER",
+     "cantidad": "120000",
+     "precio": "57.3135",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "7001-2",
+     "instrumento": "ENELAM",
+     "cantidad": "25000",
+     "precio": "92.1602",
+     "moneda": "CLP"
+    }
+   ]
+  },
+  {
+   "banco": "callecalle",
+   "fecha": "2026-11-11",
+   "filas": [
+    {
+     "cuenta": "CC-310",
+     "instrumento": "CFIAUSTRAL",
+     "cantidad": "800",
+     "precio": "25029.673",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "CC-310",
+     "instrumento": "CFIRIOS",
+     "cantidad": "1250.5",
+     "precio": "18437.5916",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "CC-310",
+     "instrumento": "COPEC",
+     "cantidad": "650",
+     "precio": "6370.9057",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "CC-455",
+     "instrumento": "CFISELVA",
+     "cantidad": "310.25",
+     "precio": "31261.3555",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "CC-455",
+     "instrumento": "CHILE",
+     "cantidad": "40000",
+     "precio": "128.5862",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "CC-455",
+     "instrumento": "CFIRIOS",
+     "cantidad": "900",
+     "precio": "18437.5916",
+     "moneda": "CLP"
+    }
+   ]
+  }
+ ],
+ "movimientos": [
+  {
+   "banco": "alerce",
+   "fecha": "2026-11-11",
+   "filas": [
+    {
+     "cuenta": "7001-1",
+     "instrumento": "CHILE",
+     "cantidad": "5000",
+     "precio": "128.5862",
+     "moneda": "CLP"
+    }
+   ]
+  },
+  {
+   "banco": "callecalle",
+   "fecha": "2026-11-11",
+   "filas": [
+    {
+     "cuenta": "CC-455",
+     "instrumento": "CHILE",
+     "cantidad": "-5000",
+     "precio": "128.5862",
+     "moneda": "CLP"
+    }
+   ]
+  }
+ ],
+ "estados": [
+  {
+   "fecha": "2026-11-10",
+   "banco": "alerce",
+   "tipo": "posiciones",
+   "archivo": "ALERCE_POS_20261110.csv",
+   "estado": "recibido",
+   "motivo": "Llegó atrasado, el 11-11.",
+   "accion": ""
+  },
+  {
+   "fecha": "2026-11-11",
+   "banco": "alerce",
+   "tipo": "posiciones",
+   "archivo": "ALERCE_POS_20261111.csv",
+   "estado": "recibido",
+   "motivo": "",
+   "accion": ""
+  },
+  {
+   "fecha": "2026-11-11",
+   "banco": "alerce",
+   "tipo": "movimientos",
+   "archivo": "ALERCE_MOV_20261111.csv",
+   "estado": "recibido",
+   "motivo": "",
+   "accion": ""
+  },
+  {
+   "fecha": "2026-11-11",
+   "banco": "callecalle",
+   "tipo": "posiciones",
+   "archivo": "CC_posiciones_11-11-2026.csv",
+   "estado": "reemplazado",
+   "motivo": "Se usa CC_posiciones_11-11-2026_v2.csv, que llegó después y pasó los controles. Problema de este archivo: No calza con lo que había el 10-11 más las compras y ventas: CC-455 CHILE debía tener 40.000 y trae 45.000.",
+   "accion": ""
+  },
+  {
+   "fecha": "2026-11-11",
+   "banco": "callecalle",
+   "tipo": "posiciones",
+   "archivo": "CC_posiciones_11-11-2026_v2.csv",
+   "estado": "recibido",
+   "motivo": "Llegó a las 09:41, después de la hora límite (09:00).",
+   "accion": ""
+  },
+  {
+   "fecha": "2026-11-11",
+   "banco": "callecalle",
+   "tipo": "movimientos",
+   "archivo": "CC_movimientos_11-11-2026.csv",
+   "estado": "recibido",
+   "motivo": "",
+   "accion": ""
+  },
+  {
+   "fecha": "2026-11-11",
+   "banco": "lingue",
+   "tipo": "posiciones",
+   "archivo": "",
+   "estado": "no_esperado",
+   "motivo": "No había que esperarlo: Veterans Day (US).",
+   "accion": ""
+  },
+  {
+   "fecha": "2026-11-11",
+   "banco": "lingue",
+   "tipo": "movimientos",
+   "archivo": "",
+   "estado": "no_esperado",
+   "motivo": "No había que esperarlo: Veterans Day (US).",
+   "accion": ""
+  }
+ ]
+}

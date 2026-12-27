@@ -1,0 +1,184 @@
+{
+ "posiciones": [
+  {
+   "banco": "callecalle",
+   "fecha": "2026-11-10",
+   "filas": [
+    {
+     "cuenta": "CC-310",
+     "instrumento": "CFIAUSTRAL",
+     "cantidad": "800",
+     "precio": "24972.1441",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "CC-310",
+     "instrumento": "CFIRIOS",
+     "cantidad": "1250.5",
+     "precio": "18414.0414",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "CC-310",
+     "instrumento": "COPEC",
+     "cantidad": "650",
+     "precio": "6404.4376",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "CC-455",
+     "instrumento": "CFISELVA",
+     "cantidad": "310.25",
+     "precio": "31237.7583",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "CC-455",
+     "instrumento": "CHILE",
+     "cantidad": "45000",
+     "precio": "130.215",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "CC-455",
+     "instrumento": "CFIRIOS",
+     "cantidad": "900",
+     "precio": "18414.0414",
+     "moneda": "CLP"
+    }
+   ]
+  },
+  {
+   "banco": "lingue",
+   "fecha": "2026-11-10",
+   "filas": [
+    {
+     "cuenta": "LT88010",
+     "instrumento": "AAPL",
+     "cantidad": "120",
+     "precio": "231.1296",
+     "moneda": "USD"
+    },
+    {
+     "cuenta": "LT88010",
+     "instrumento": "MSFT",
+     "cantidad": "40",
+     "precio": "455.9141",
+     "moneda": "USD"
+    },
+    {
+     "cuenta": "LT88010",
+     "instrumento": "VOO",
+     "cantidad": "70",
+     "precio": "555.5512",
+     "moneda": "USD"
+    },
+    {
+     "cuenta": "LT88022",
+     "instrumento": "SPY",
+     "cantidad": "30",
+     "precio": "619.6725",
+     "moneda": "USD"
+    },
+    {
+     "cuenta": "LT88022",
+     "instrumento": "AAPL",
+     "cantidad": "75",
+     "precio": "231.1296",
+     "moneda": "USD"
+    },
+    {
+     "cuenta": "LT88022",
+     "instrumento": "KO",
+     "cantidad": "250",
+     "precio": "68.0316",
+     "moneda": "USD"
+    }
+   ]
+  }
+ ],
+ "movimientos": [
+  {
+   "banco": "alerce",
+   "fecha": "2026-11-10",
+   "filas": [
+    {
+     "cuenta": "7001-2",
+     "instrumento": "CMPC",
+     "cantidad": "-700",
+     "precio": "1475.2496",
+     "moneda": "CLP"
+    }
+   ]
+  },
+  {
+   "banco": "lingue",
+   "fecha": "2026-11-10",
+   "filas": [
+    {
+     "cuenta": "LT88010",
+     "instrumento": "VOO",
+     "cantidad": "5",
+     "precio": "555.5512",
+     "moneda": "USD"
+    }
+   ]
+  }
+ ],
+ "estados": [
+  {
+   "fecha": "2026-11-10",
+   "banco": "alerce",
+   "tipo": "posiciones",
+   "archivo": "",
+   "estado": "falta",
+   "motivo": "No llegó. Debía estar a las 08:30.",
+   "accion": "Pedir el archivo al banco."
+  },
+  {
+   "fecha": "2026-11-10",
+   "banco": "alerce",
+   "tipo": "movimientos",
+   "archivo": "ALERCE_MOV_20261110.csv",
+   "estado": "recibido",
+   "motivo": "",
+   "accion": ""
+  },
+  {
+   "fecha": "2026-11-10",
+   "banco": "callecalle",
+   "tipo": "posiciones",
+   "archivo": "CC_posiciones_10-11-2026.csv",
+   "estado": "recibido",
+   "motivo": "No tenemos los movimientos del 10-11, pero las cantidades calzan con las del 09-11.",
+   "accion": ""
+  },
+  {
+   "fecha": "2026-11-10",
+   "banco": "callecalle",
+   "tipo": "movimientos",
+   "archivo": "CC_movimientos_10-11-2026.csv",
+   "estado": "revisar",
+   "motivo": "El archivo llegó vacío, sin siquiera los títulos de las columnas.",
+   "accion": "Pedir al banco que lo reenvíe o confirme que no hubo operaciones."
+  },
+  {
+   "fecha": "2026-11-10",
+   "banco": "lingue",
+   "tipo": "posiciones",
+   "archivo": "lingue-positions-2026-11-10.json",
+   "estado": "recibido",
+   "motivo": "",
+   "accion": ""
+  },
+  {
+   "fecha": "2026-11-10",
+   "banco": "lingue",
+   "tipo": "movimientos",
+   "archivo": "lingue-transactions-2026-11-10.json",
+   "estado": "recibido",
+   "motivo": "",
+   "accion": ""
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+fecha,banco,tipo,archivo,estado,motivo,accion
+2026-11-09,alerce,posiciones,ALERCE_POS_20261109.csv,recibido,Primer día: no hay un día anterior con que comparar.,
+2026-11-09,alerce,movimientos,ALERCE_MOV_20261109.csv,recibido,,
+2026-11-09,callecalle,posiciones,CC_posiciones_09-11-2026.csv,recibido,Primer día: no hay un día anterior con que comparar.,
+2026-11-09,callecalle,movimientos,CC_movimientos_09-11-2026.csv,recibido,,
+2026-11-09,lingue,posiciones,lingue-positions-2026-11-09.json,recibido,Primer día: no hay un día anterior con que comparar.,
+2026-11-09,lingue,movimientos,lingue-transactions-2026-11-09.json,recibido,,

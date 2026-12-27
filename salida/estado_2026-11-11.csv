@@ -1,0 +1,9 @@
+fecha,banco,tipo,archivo,estado,motivo,accion
+2026-11-10,alerce,posiciones,ALERCE_POS_20261110.csv,recibido,"Llegó atrasado, el 11-11.",
+2026-11-11,alerce,posiciones,ALERCE_POS_20261111.csv,recibido,,
+2026-11-11,alerce,movimientos,ALERCE_MOV_20261111.csv,recibido,,
+2026-11-11,callecalle,posiciones,CC_posiciones_11-11-2026.csv,reemplazado,"Se usa CC_posiciones_11-11-2026_v2.csv, que llegó después y pasó los controles. Problema de este archivo: No calza con lo que había el 10-11 más las compras y ventas: CC-455 CHILE debía tener 40.000 y trae 45.000.",
+2026-11-11,callecalle,posiciones,CC_posiciones_11-11-2026_v2.csv,recibido,"Llegó a las 09:41, después de la hora límite (09:00).",
+2026-11-11,callecalle,movimientos,CC_movimientos_11-11-2026.csv,recibido,,
+2026-11-11,lingue,posiciones,,no_esperado,No había que esperarlo: Veterans Day (US).,
+2026-11-11,lingue,movimientos,,no_esperado,No había que esperarlo: Veterans Day (US).,

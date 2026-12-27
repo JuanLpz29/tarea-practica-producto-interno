@@ -1,0 +1,259 @@
+{
+ "posiciones": [
+  {
+   "banco": "alerce",
+   "fecha": "2026-11-09",
+   "filas": [
+    {
+     "cuenta": "7001-1",
+     "instrumento": "COPEC",
+     "cantidad": "1600",
+     "precio": "6359.0751",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "7001-1",
+     "instrumento": "SQM-B",
+     "cantidad": "220",
+     "precio": "41187.4052",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "7001-1",
+     "instrumento": "CHILE",
+     "cantidad": "90000",
+     "precio": "128.8588",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "7001-1",
+     "instrumento": "CENCOSUD",
+     "cantidad": "4000",
+     "precio": "2304.744",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "7001-2",
+     "instrumento": "FALABELLA",
+     "cantidad": "3100",
+     "precio": "4065.8821",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "7001-2",
+     "instrumento": "CMPC",
+     "cantidad": "5200",
+     "precio": "1507.0603",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "7001-2",
+     "instrumento": "BSANTANDER",
+     "cantidad": "120000",
+     "precio": "57.7456",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "7001-2",
+     "instrumento": "ENELAM",
+     "cantidad": "25000",
+     "precio": "93.6672",
+     "moneda": "CLP"
+    }
+   ]
+  },
+  {
+   "banco": "callecalle",
+   "fecha": "2026-11-09",
+   "filas": [
+    {
+     "cuenta": "CC-310",
+     "instrumento": "CFIAUSTRAL",
+     "cantidad": "800",
+     "precio": "24888.2472",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "CC-310",
+     "instrumento": "CFIRIOS",
+     "cantidad": "1250.5",
+     "precio": "18183.2317",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "CC-310",
+     "instrumento": "COPEC",
+     "cantidad": "650",
+     "precio": "6359.0751",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "CC-455",
+     "instrumento": "CFISELVA",
+     "cantidad": "310.25",
+     "precio": "31432.3139",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "CC-455",
+     "instrumento": "CHILE",
+     "cantidad": "45000",
+     "precio": "128.8588",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "CC-455",
+     "instrumento": "CFIRIOS",
+     "cantidad": "900",
+     "precio": "18183.2317",
+     "moneda": "CLP"
+    }
+   ]
+  },
+  {
+   "banco": "lingue",
+   "fecha": "2026-11-09",
+   "filas": [
+    {
+     "cuenta": "LT88010",
+     "instrumento": "AAPL",
+     "cantidad": "120",
+     "precio": "229.049",
+     "moneda": "USD"
+    },
+    {
+     "cuenta": "LT88010",
+     "instrumento": "MSFT",
+     "cantidad": "40",
+     "precio": "457.2696",
+     "moneda": "USD"
+    },
+    {
+     "cuenta": "LT88010",
+     "instrumento": "VOO",
+     "cantidad": "65",
+     "precio": "566.5531",
+     "moneda": "USD"
+    },
+    {
+     "cuenta": "LT88022",
+     "instrumento": "SPY",
+     "cantidad": "30",
+     "precio": "607.6781",
+     "moneda": "USD"
+    },
+    {
+     "cuenta": "LT88022",
+     "instrumento": "AAPL",
+     "cantidad": "75",
+     "precio": "229.049",
+     "moneda": "USD"
+    },
+    {
+     "cuenta": "LT88022",
+     "instrumento": "KO",
+     "cantidad": "250",
+     "precio": "69.767",
+     "moneda": "USD"
+    }
+   ]
+  }
+ ],
+ "movimientos": [
+  {
+   "banco": "alerce",
+   "fecha": "2026-11-09",
+   "filas": [
+    {
+     "cuenta": "7001-1",
+     "instrumento": "COPEC",
+     "cantidad": "100",
+     "precio": "6359.0751",
+     "moneda": "CLP"
+    }
+   ]
+  },
+  {
+   "banco": "callecalle",
+   "fecha": "2026-11-09",
+   "filas": [
+    {
+     "cuenta": "CC-310",
+     "instrumento": "COPEC",
+     "cantidad": "50",
+     "precio": "6359.0751",
+     "moneda": "CLP"
+    }
+   ]
+  },
+  {
+   "banco": "lingue",
+   "fecha": "2026-11-09",
+   "filas": [
+    {
+     "cuenta": "LT88022",
+     "instrumento": "KO",
+     "cantidad": "40",
+     "precio": "69.767",
+     "moneda": "USD"
+    }
+   ]
+  }
+ ],
+ "estados": [
+  {
+   "fecha": "2026-11-09",
+   "banco": "alerce",
+   "tipo": "posiciones",
+   "archivo": "ALERCE_POS_20261109.csv",
+   "estado": "recibido",
+   "motivo": "Primer día: no hay un día anterior con que comparar.",
+   "accion": ""
+  },
+  {
+   "fecha": "2026-11-09",
+   "banco": "alerce",
+   "tipo": "movimientos",
+   "archivo": "ALERCE_MOV_20261109.csv",
+   "estado": "recibido",
+   "motivo": "",
+   "accion": ""
+  },
+  {
+   "fecha": "2026-11-09",
+   "banco": "callecalle",
+   "tipo": "posiciones",
+   "archivo": "CC_posiciones_09-11-2026.csv",
+   "estado": "recibido",
+   "motivo": "Primer día: no hay un día anterior con que comparar.",
+   "accion": ""
+  },
+  {
+   "fecha": "2026-11-09",
+   "banco": "callecalle",
+   "tipo": "movimientos",
+   "archivo": "CC_movimientos_09-11-2026.csv",
+   "estado": "recibido",
+   "motivo": "",
+   "accion": ""
+  },
+  {
+   "fecha": "2026-11-09",
+   "banco": "lingue",
+   "tipo": "posiciones",
+   "archivo": "lingue-positions-2026-11-09.json",
+   "estado": "recibido",
+   "motivo": "Primer día: no hay un día anterior con que comparar.",
+   "accion": ""
+  },
+  {
+   "fecha": "2026-11-09",
+   "banco": "lingue",
+   "tipo": "movimientos",
+   "archivo": "lingue-transactions-2026-11-09.json",
+   "estado": "recibido",
+   "motivo": "",
+   "accion": ""
+  }
+ ]
+}

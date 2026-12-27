@@ -1,0 +1,7 @@
+fecha,banco,tipo,archivo,estado,motivo,accion
+2026-11-13,alerce,posiciones,ALERCE_POS_20261113.csv,revisar,"No calza con lo que había el 11-11 más las compras y ventas: no vienen 7001-1 CENCOSUD, 7001-2 BSANTANDER, 7001-2 CMPC y 2 más.",Preguntar al banco cuál es el dato correcto y pedir el archivo corregido. No usar estas posiciones.
+2026-11-13,alerce,movimientos,ALERCE_MOV_20261113.csv,recibido,,
+2026-11-13,callecalle,posiciones,CC_posiciones_13-11-2026.csv,revisar,La línea 5 (CC-455 CFISELVA) trae 6 datos en vez de 7.,Pedir al banco que confirme el formato o reenvíe el archivo. No usarlo mientras tanto.
+2026-11-13,callecalle,movimientos,CC_movimientos_13-11-2026.csv,recibido,,
+2026-11-13,lingue,posiciones,lingue-positions-2026-11-13.json,revisar,No calza con lo que había el 10-11 más las compras y ventas: LT88010 MSFT debía tener 40 y trae 400.,Preguntar al banco cuál es el dato correcto y pedir el archivo corregido. No usar estas posiciones.
+2026-11-13,lingue,movimientos,lingue-transactions-2026-11-13.json,recibido,,
