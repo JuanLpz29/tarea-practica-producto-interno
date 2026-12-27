@@ -7,11 +7,15 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from datetime import date
+from decimal import Decimal
 from pathlib import Path
+from unittest import mock
 
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ))
 from control.dia import procesar_dia  # noqa: E402
+from lectores import FICHAS, leer  # noqa: E402
 
 LOS_CINCO = [f"2026-11-{d:02}" for d in range(9, 14)]
 LUNES = "2026-11-16"  # día inventado, posterior a los cinco de la tarea
@@ -98,6 +102,19 @@ class Escenarios(unittest.TestCase):
         self.assertIn("CFISELVA", estados["CC_posiciones_13-11-2026.csv"]["motivo"])
         self.assertIn("debía tener 40 y trae 400", estados["lingue-positions-2026-11-13.json"]["motivo"])
         self.assertEqual(posiciones, [])
+
+    # Un banco nuevo
+
+    def test_un_banco_csv_nuevo_solo_necesita_su_ficha(self):
+        ficha = {"formato": "csv", "separador": "|", "codificacion": "utf-8", "fecha": "%d-%m-%Y", "numero": "chileno",
+                 "posiciones": {"Cliente": "cuenta", "Papel": "instrumento", "Saldo": "cantidad",
+                                "Valor": "precio", "Divisa": "moneda", "Dia": "fecha"}}
+        archivo = "Cliente|Papel|Saldo|Valor|Divisa|Dia\nU-1|COPEC|1.500|6.380,5|CLP|16-11-2026\n"
+        with mock.patch.dict(FICHAS, ulmo=ficha):
+            fechas, filas = leer("ulmo", "posiciones", archivo.encode())
+        self.assertEqual(fechas, {date(2026, 11, 16)})
+        self.assertEqual(filas, [{"cuenta": "U-1", "instrumento": "COPEC", "cantidad": Decimal("1500"),
+                                  "precio": Decimal("6380.5"), "moneda": "CLP"}])
 
     # Los comandos
 

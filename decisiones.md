@@ -26,7 +26,7 @@
 - **Opciones:** leer `units` como si fuera `quantity` y publicar con una nota, o esperar la confirmación del banco.
 - **Elección:** `revisar`. Es probable que signifiquen lo mismo, pero prefiero que el programa no adivine formatos.
 - **Consecuencia:** back office le pide al banco que confirme el cambio. El costo es que seis posiciones, que probablemente están bien, salen tarde.
-- **Si quedó por revisar:** le preguntaría a Lingue si `units` es la misma cantidad y si el cambio es permanente. Si lo confirma, se agrega el nombre nuevo al lector.
+- **Si quedó por revisar:** le preguntaría a Lingue si `units` es la misma cantidad y si el cambio es permanente. Si lo confirma, se cambia el nombre en la ficha del banco.
 
 ### Una fila incompleta en Callecalle (13 de noviembre, `CC_posiciones_13-11-2026.csv`)
 

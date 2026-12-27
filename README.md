@@ -24,10 +24,8 @@ Los dos comandos están en la raíz y la lógica en tres carpetas:
 procesar.py             un día
 procesar_todos.py       todos los días, en orden
 lectores/               entiende el formato de cada banco
-    alerce.py
-    callecalle.py
-    lingue.py
-    comun.py            lo que comparten los tres
+    fichas.py           cómo escribe cada banco: separador, fechas, números y columnas
+    lectura.py          lee CSV y JSON según la ficha
 control/                decide qué se puede usar
     dia.py              recorrido completo de un día: empezar a leer por aquí
     reglas.py           cuadre de cantidades y control de precios
@@ -41,7 +39,13 @@ archivos_esperados.csv  qué manda cada banco y hasta qué hora
 feriados.csv            feriados por país
 ```
 
-Para agregar un banco: crear su lector, sumarlo a `LECTORES` en `lectores/__init__.py` y agregar sus archivos a `archivos_esperados.csv`.
+Para agregar un banco que mande CSV o JSON no hay que escribir otro lector:
+
+1. Agregar su ficha en `lectores/fichas.py`.
+2. Agregar sus archivos en `archivos_esperados.csv`, con el mismo nombre de banco.
+3. Si es de otro país, agregar sus feriados en `feriados.csv`.
+
+Todavía falta resolver su primer día: como no tiene historia, sus posiciones quedan en `revisar` (ver "Límites conocidos").
 
 ## Cómo decide
 
@@ -67,7 +71,7 @@ Los supuestos detrás de estas reglas están en [`decisiones.md`](decisiones.md#
 
 Usé Claude, con su herramienta de proyectos (para trabajar con hilos), para escribir el código y las pruebas, y para discutir los casos dudosos. Las decisiones son mías. `decisiones.md` se redactó con ayuda de IA a partir de ellas.
 
-Dos momentos en que corregí lo que propuso:
+Tres momentos en que corregí o cuestioné lo que propuso:
 
 **1. Separar los comandos.** La IA puso el proceso de un día y el de todos en `procesar.py`, y se elegía con un argumento:
 
@@ -84,6 +88,14 @@ lectores.py  memoria.py  procesar.py  procesar_todos.py  reglas.py  vista.py
 ```
 
 Le pedí: "necesito modularizar esto por favor armemos carpetas para que tenga un ORDEN". Ahora la raíz solo tiene los dos comandos, y cada carpeta tiene una responsabilidad.
+
+**3. No crear un archivo por banco.** Al ordenar las carpetas, la IA hizo un lector para cada banco:
+
+```python
+LECTORES = {"alerce": leer_alerce, "callecalle": leer_callecalle, "lingue": leer_lingue}
+```
+
+Lo cuestioné: "hay que hacer un .py nuevo por cada banco que agreguemos?". La IA propuso entonces una ficha de datos por banco y dos lectores comunes, y elegí esa opción porque repite menos código y crece mejor. Los resultados de los cinco días no cambiaron.
 
 ## Tiempo y qué haría con más
 
