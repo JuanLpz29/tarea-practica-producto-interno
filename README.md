@@ -50,9 +50,17 @@ Para un día nuevo, deja su carpeta en `dias/` y procésala. Los días van en or
 
 ## Cómo usé la IA
 
-PENDIENTE: herramientas y hasta tres momentos reales en que corregí o descarté algo, con el extracto.
+Usé Claude (Claude Code) para escribir el código y las pruebas, y para discutir los casos dudosos. Las decisiones son mías. `decisiones.md` se redactó con ayuda de IA a partir de ellas.
 
 También revisé como referencia la solución de un amigo. De ahí tomé el enfoque general de cuadrar posiciones con movimientos y guardar memoria por día; este código se escribió desde cero.
+
+**Un momento en que corregí lo que propuso: separar los comandos.** La IA puso el proceso de un día y el de todos en `procesar.py`, y se elegía con un argumento:
+
+```python
+opciones.add_argument("--todos", action="store_true", help="procesa todas las carpetas de dias/, en orden")
+```
+
+Después de ver cómo lo organizaba mi amigo, pedí "procesar todos separado de procesar", porque prefiero tener cada cosa en su archivo. Ahora `procesar.py` hace un día y `procesar_todos.py` los recorre en orden.
 
 ## Tiempo y qué haría con más
 

@@ -1,14 +1,43 @@
 # Decisiones
 
-Elige las cinco situaciones que consideres más delicadas y copia este bloque para cada una. Las demás basta con que se entiendan en el `motivo` del estado.
+### Lingue no envía nada en un feriado (11 de noviembre, posiciones y movimientos)
 
-### Nombre corto (día y archivo)
+- **Evidencia:** ese día no llegó ningún archivo de Lingue. Es un banco de Estados Unidos (`US`) y el 11 de noviembre es Veterans Day, feriado bancario en ese país.
+- **Opciones:** `falta`, para que back office lo reclame, o `no_esperado`.
+- **Elección:** `no_esperado` en los dos archivos. Supongo que el banco no envía información en sus feriados. Un día hábil normal sin archivos sería `falta`.
+- **Consecuencia:** back office ve que Lingue no envía archivos ese día y no tiene que hacer nada. No publico posiciones de Lingue ni repito las del día 10. Si mi supuesto está mal, nadie reclamaría un archivo que sí debía llegar.
+- **Qué falta saber:** la bolsa de Estados Unidos sí abre ese día (no está entre los [feriados de la NYSE](https://www.nyse.com/trade/hours-calendars)), así que pudo haber operaciones. Le preguntaría a Lingue si envía archivos en los feriados bancarios.
 
-- **Evidencia:** qué viste en los archivos.
-- **Opciones:** cuáles consideraste.
-- **Elección:** qué hizo tu programa y con qué estado quedó.
-- **Consecuencia:** qué ve back office y qué pasa con las posiciones.
-- **Si quedó por revisar:** qué falta saber y a quién se lo preguntarías.
+### Lingue cambia `quantity` por `units` (12 de noviembre, `lingue-positions-2026-11-12.json`)
+
+- **Evidencia:** el campo de la cantidad cambió de nombre sin aviso. Los números cuadran con el día 10: SPY tenía 30, se vendieron 6 y quedan 24. Las otras cinco cantidades no cambiaron.
+- **Opciones:** leer `units` como si fuera `quantity` y publicar con una nota, o esperar la confirmación del banco.
+- **Elección:** `revisar`. Es probable que signifiquen lo mismo, pero prefiero que el programa no adivine formatos.
+- **Consecuencia:** back office le pide al banco que confirme el cambio. El costo es que seis posiciones, que probablemente están bien, salen tarde.
+- **Si quedó por revisar:** le preguntaría a Lingue si `units` es la misma cantidad y si el cambio es permanente. Si lo confirma, se agrega el nombre nuevo al lector.
+
+### Una fila incompleta en Callecalle (13 de noviembre, `CC_posiciones_13-11-2026.csv`)
+
+- **Evidencia:** la línea 5, CFISELVA de la cuenta CC-455, trae 6 datos en vez de 7. Falta `mercado` y los valores siguientes quedaron corridos: 310.25 aparece donde va el mercado.
+- **Opciones:** corregir la fila a mano, publicar las otras cinco o retener el archivo completo.
+- **Elección:** retener el archivo completo en `revisar`. Prefiero atrasarme antes que enviar algo posiblemente erróneo.
+- **Consecuencia:** ese día no se publica ninguna posición de Callecalle, aunque cinco filas parecían buenas. Si publicara solo esas cinco, la cuenta CC-455 aparecería sin CFISELVA y alguien podría creer que ya no lo tiene.
+- **Si quedó por revisar:** le pediría a Callecalle el archivo corregido y le preguntaría si el error afectó algo más que esa fila.
+
+### Movimientos vacíos, pero posiciones completas (10 de noviembre, `CC_movimientos_10-11-2026.csv`)
+
+- **Evidencia:** el archivo de movimientos pesa 0 bytes, ni siquiera trae los títulos de las columnas. Las posiciones sí llegaron: las seis cantidades son iguales a las del día 9 y los precios cambiaron, así que no parece una copia del día anterior.
+- **Opciones:** retener también las posiciones, o publicarlas con una nota.
+- **Elección:** los movimientos quedan en `revisar` y las posiciones en `recibido`, con una nota. Un archivo vacío no me dice que no hubo operaciones, solo que no tengo el dato.
+- **Consecuencia:** back office puede usar las seis posiciones y le pide al banco los movimientos. Acepto un riesgo: si hubo una operación y las posiciones no alcanzaron a reflejarla, ese día no la detecto.
+- **Si quedó por revisar:** le preguntaría a Callecalle si no hubo operaciones el 10 o si el archivo falló.
+
+### Dos versiones del mismo archivo (11 de noviembre, `CC_posiciones_11-11-2026.csv` y su `_v2`)
+
+- **Evidencia:** la cuenta CC-455 tenía 45.000 CHILE el día 10 y el 11 vendió 5.000, así que debía quedar con 40.000. La primera versión dice 45.000 y la segunda, 40.000. Es la única diferencia entre las dos.
+- **Opciones:** usar la primera, que llegó a tiempo; usar la segunda, que llegó a las 09:41, después del límite de las 09:00; o dejar ambas en `revisar`.
+- **Elección:** la segunda queda en `recibido` y la primera en `reemplazado`. La uso porque cuadra con la venta. Que sea la más nueva no basta.
+- **Consecuencia:** back office usa los 40.000 correctos, 41 minutos después del límite, y ve por qué se descartó la otra versión. Si la segunda no hubiera cuadrado, ambas habrían quedado en `revisar` y no habría publicado nada de Callecalle.
 
 ## Si esto funcionara todos los días
 

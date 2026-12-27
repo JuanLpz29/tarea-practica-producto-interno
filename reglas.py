@@ -11,7 +11,7 @@ PRIMER_DIA = date(2026, 11, 9)          # el único día en que no hay con qué 
 CAMBIO_MAXIMO_DIARIO = Decimal("0.25")  # precio de hoy contra el último confiable
 DIFERENCIA_MAXIMA_MOV = Decimal("0.10") # precio de una compra o venta contra el de la posición
 
-# DECISIÓN PROVISORIA: si no tenemos los movimientos pero las cantidades no
+# DECISIÓN: si no tenemos los movimientos pero las cantidades no
 # cambiaron, se publica con una nota. False = queda en revisar.
 PUBLICAR_SIN_MOVIMIENTOS = True
 

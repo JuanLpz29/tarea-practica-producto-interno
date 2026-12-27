@@ -10,7 +10,7 @@ import re
 from datetime import datetime
 from decimal import Decimal
 
-# DECISIÓN PROVISORIA: el 12-11 Lingue mandó `units` en vez de `quantity`.
+# DECISIÓN: el 12-11 Lingue mandó `units` en vez de `quantity`.
 # False = queda en revisar. True = se acepta como si dijera `quantity`.
 LINGUE_ACEPTA_UNITS = False
 
@@ -126,7 +126,7 @@ def leer_tabla(texto, separador, columnas):
     if filas[0] != columnas:
         raise error_formato("Los títulos de las columnas no son los habituales.")
     for n, fila in enumerate(filas[1:], start=2):
-        # DECISIÓN PROVISORIA: una sola fila mala retiene el archivo completo.
+        # DECISIÓN: una sola fila mala retiene el archivo completo.
         if len(fila) != len(columnas):
             raise error_formato(f"La línea {n} ({' '.join(fila[1:3])}) trae {len(fila)} datos "
                                 f"en vez de {len(columnas)}.")
