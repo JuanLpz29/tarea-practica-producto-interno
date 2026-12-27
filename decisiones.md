@@ -7,7 +7,7 @@
 - **Horas:** el enunciado solo dice que la hora de recepción es de Chile. Supongo que las horas límite también lo son, incluso para Lingue.
 - **Primer día:** el 9 de noviembre no hay con qué comparar, así que acepto las posiciones si el archivo está completo y bien escrito. Cualquier otro día sin historia queda en `revisar`.
 - **Cantidades:** solo cambian por compras y ventas. En la realidad también podría haber traspasos o divisiones de acciones, y el programa los dejaría en `revisar`.
-- **Precios:** mando a `revisar` un cambio de más de 25% desde la última posición confiable, o una compra o venta con más de 10% de diferencia con el precio de la posición. Son límites iniciales que habría que ajustar con más historia. En estos cinco días ningún precio cambió más de 3%.
+- **Precios:** mando a `revisar` un cambio de más de 25% desde la última posición confiable, o una compra o venta con más de 10% de diferencia con el precio de la posición. El 25% queda muy por encima de los cambios de estos cinco días, que no pasaron de 3%, y muy por debajo de un error de decimales, que multiplica o divide el precio por 10. Son límites iniciales: confirmaría con back office si les acomodan o prefieren ajustarlos.
 - **"Al cierre del día":** el enunciado define así las posiciones, pero los archivos llegan la mañana de ese mismo día. Uso la fecha que trae cada archivo y le preguntaría a los bancos a qué cierre corresponde.
 
 ## Las cinco situaciones más delicadas
