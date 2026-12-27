@@ -87,6 +87,6 @@ Le pedí: "necesito modularizar esto por favor armemos carpetas para que tenga u
 
 ## Tiempo y qué haría con más
 
-Le dediqué entre 4 y 5 horas, incluido el estudio del enunciado y de los datos.
+Le dediqué al menos 4 horas, incluido el estudio del enunciado y de los datos.
 
 Con más tiempo armaría una API con un entorno de pruebas, donde se puedan ejecutar distintas versiones del programa con los mismos archivos y comparar sus resultados antes de publicar. Eso ayudaría a evitar el problema de la pregunta "Cambios" de `decisiones.md`. Después haría la API de producción, para que otros sistemas consulten el estado de cada banco y las posiciones confiables.
