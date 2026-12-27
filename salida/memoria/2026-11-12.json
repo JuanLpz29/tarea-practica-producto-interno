@@ -1,0 +1,141 @@
+{
+ "posiciones": [
+  {
+   "banco": "callecalle",
+   "fecha": "2026-11-12",
+   "filas": [
+    {
+     "cuenta": "CC-310",
+     "instrumento": "CFIAUSTRAL",
+     "cantidad": "800",
+     "precio": "25228.0199",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "CC-310",
+     "instrumento": "CFIRIOS",
+     "cantidad": "1250.5",
+     "precio": "18485.3902",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "CC-310",
+     "instrumento": "COPEC",
+     "cantidad": "650",
+     "precio": "6336.7807",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "CC-455",
+     "instrumento": "CFISELVA",
+     "cantidad": "310.25",
+     "precio": "31332.5627",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "CC-455",
+     "instrumento": "CHILE",
+     "cantidad": "40000",
+     "precio": "127.2229",
+     "moneda": "CLP"
+    },
+    {
+     "cuenta": "CC-455",
+     "instrumento": "CFIRIOS",
+     "cantidad": "900",
+     "precio": "18485.3902",
+     "moneda": "CLP"
+    }
+   ]
+  }
+ ],
+ "movimientos": [
+  {
+   "banco": "alerce",
+   "fecha": "2026-11-12",
+   "filas": [
+    {
+     "cuenta": "7001-2",
+     "instrumento": "FALABELLA",
+     "cantidad": "400",
+     "precio": "4140.1738",
+     "moneda": "CLP"
+    }
+   ]
+  },
+  {
+   "banco": "callecalle",
+   "fecha": "2026-11-12",
+   "filas": []
+  },
+  {
+   "banco": "lingue",
+   "fecha": "2026-11-12",
+   "filas": [
+    {
+     "cuenta": "LT88022",
+     "instrumento": "SPY",
+     "cantidad": "-6",
+     "precio": "613.2455",
+     "moneda": "USD"
+    }
+   ]
+  }
+ ],
+ "estados": [
+  {
+   "fecha": "2026-11-12",
+   "banco": "alerce",
+   "tipo": "posiciones",
+   "archivo": "ALERCE_POS_20261112.csv",
+   "estado": "revisar",
+   "motivo": "El nombre dice 12-11-2026, pero adentro vienen datos del 11-11-2026.",
+   "accion": "Pedir al banco el archivo del 12-11-2026. No usar este."
+  },
+  {
+   "fecha": "2026-11-12",
+   "banco": "alerce",
+   "tipo": "movimientos",
+   "archivo": "ALERCE_MOV_20261112.csv",
+   "estado": "recibido",
+   "motivo": "",
+   "accion": ""
+  },
+  {
+   "fecha": "2026-11-12",
+   "banco": "callecalle",
+   "tipo": "posiciones",
+   "archivo": "CC_posiciones_12-11-2026.csv",
+   "estado": "recibido",
+   "motivo": "",
+   "accion": ""
+  },
+  {
+   "fecha": "2026-11-12",
+   "banco": "callecalle",
+   "tipo": "movimientos",
+   "archivo": "CC_movimientos_12-11-2026.csv",
+   "estado": "recibido",
+   "motivo": "El banco informa que no hubo compras ni ventas.",
+   "accion": ""
+  },
+  {
+   "fecha": "2026-11-12",
+   "banco": "lingue",
+   "tipo": "posiciones",
+   "archivo": "lingue-positions-2026-11-12.json",
+   "estado": "revisar",
+   "motivo": "El banco cambió los campos del archivo. Falta: quantity. Nuevo: units.",
+   "accion": "Pedir al banco que confirme el formato o reenvíe el archivo. No usarlo mientras tanto."
+  },
+  {
+   "fecha": "2026-11-12",
+   "banco": "lingue",
+   "tipo": "movimientos",
+   "archivo": "lingue-transactions-2026-11-12.json",
+   "estado": "recibido",
+   "motivo": "",
+   "accion": ""
+  }
+ ]
+}

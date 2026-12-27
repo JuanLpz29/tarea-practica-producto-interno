@@ -1,0 +1,7 @@
+fecha,banco,tipo,archivo,estado,motivo,accion
+2026-11-12,alerce,posiciones,ALERCE_POS_20261112.csv,revisar,"El nombre dice 12-11-2026, pero adentro vienen datos del 11-11-2026.",Pedir al banco el archivo del 12-11-2026. No usar este.
+2026-11-12,alerce,movimientos,ALERCE_MOV_20261112.csv,recibido,,
+2026-11-12,callecalle,posiciones,CC_posiciones_12-11-2026.csv,recibido,,
+2026-11-12,callecalle,movimientos,CC_movimientos_12-11-2026.csv,recibido,El banco informa que no hubo compras ni ventas.,
+2026-11-12,lingue,posiciones,lingue-positions-2026-11-12.json,revisar,El banco cambió los campos del archivo. Falta: quantity. Nuevo: units.,Pedir al banco que confirme el formato o reenvíe el archivo. No usarlo mientras tanto.
+2026-11-12,lingue,movimientos,lingue-transactions-2026-11-12.json,recibido,,

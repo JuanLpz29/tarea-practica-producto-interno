@@ -1,0 +1,7 @@
+fecha,banco,tipo,archivo,estado,motivo,accion
+2026-11-10,alerce,posiciones,,falta,No llegó. Debía estar a las 08:30.,Pedir el archivo al banco.
+2026-11-10,alerce,movimientos,ALERCE_MOV_20261110.csv,recibido,,
+2026-11-10,callecalle,posiciones,CC_posiciones_10-11-2026.csv,recibido,"No tenemos los movimientos del 10-11, pero las cantidades calzan con las del 09-11.",
+2026-11-10,callecalle,movimientos,CC_movimientos_10-11-2026.csv,revisar,"El archivo llegó vacío, sin siquiera los títulos de las columnas.",Pedir al banco que lo reenvíe o confirme que no hubo operaciones.
+2026-11-10,lingue,posiciones,lingue-positions-2026-11-10.json,recibido,,
+2026-11-10,lingue,movimientos,lingue-transactions-2026-11-10.json,recibido,,
