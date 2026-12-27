@@ -59,7 +59,7 @@ Los supuestos detrás de estas reglas están en [`decisiones.md`](decisiones.md#
 
 ## Límites conocidos
 
-- Back office no puede aprobar un archivo en `revisar` desde el programa: hay que recibir uno corregido.
+- Si un archivo queda en `revisar`, back office no tiene un botón para aceptarlo. Sus posiciones se publican solo cuando el banco manda otro archivo que pase los controles.
 - Un banco nuevo no tiene historia, así que sus posiciones quedarían en `revisar`: falta una forma de aceptar su primer día.
 - Si llega una corrección de un día anterior, los días posteriores no se recalculan solos.
 
