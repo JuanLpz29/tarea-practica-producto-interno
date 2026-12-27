@@ -1,5 +1,17 @@
 # Decisiones
 
+## Mis supuestos
+
+- **Feriados:** un banco no envía archivos en los feriados bancarios de su país. La duda está más abajo, en el caso de Lingue.
+- **Atrasos:** un archivo que llega tarde sirve igual si pasa los controles. Queda en `recibido` y el motivo menciona el atraso.
+- **Horas:** el enunciado solo dice que la hora de recepción es de Chile. Supongo que las horas límite también lo son, incluso para Lingue.
+- **Primer día:** el 9 de noviembre no hay con qué comparar, así que acepto las posiciones si el archivo está completo y bien escrito. Cualquier otro día sin historia queda en `revisar`.
+- **Cantidades:** solo cambian por compras y ventas. En la realidad también podría haber traspasos o divisiones de acciones, y el programa los dejaría en `revisar`.
+- **Precios:** mando a `revisar` un cambio de más de 25% desde la última posición confiable, o una compra o venta con más de 10% de diferencia con el precio de la posición. Son límites iniciales que habría que ajustar con más historia. En estos cinco días ningún precio cambió más de 3%.
+- **"Al cierre del día":** el enunciado define así las posiciones, pero los archivos llegan la mañana de ese mismo día. Uso la fecha que trae cada archivo y le preguntaría a los bancos a qué cierre corresponde.
+
+## Las cinco situaciones más delicadas
+
 ### Lingue no envía nada en un feriado (11 de noviembre, posiciones y movimientos)
 
 - **Evidencia:** ese día no llegó ningún archivo de Lingue. Es un banco de Estados Unidos (`US`) y el 11 de noviembre es Veterans Day, feriado bancario en ese país.
@@ -38,16 +50,6 @@
 - **Opciones:** usar la primera, que llegó a tiempo; usar la segunda, que llegó a las 09:41, después del límite de las 09:00; o dejar ambas en `revisar`.
 - **Elección:** la segunda queda en `recibido` y la primera en `reemplazado`. La uso porque cuadra con la venta. Que sea la más nueva no basta.
 - **Consecuencia:** back office usa los 40.000 correctos, 41 minutos después del límite, y ve por qué se descartó la otra versión. Si la segunda no hubiera cuadrado, ambas habrían quedado en `revisar` y no habría publicado nada de Callecalle.
-
-## Mis supuestos
-
-- **Feriados:** un banco no envía archivos en los feriados bancarios de su país. La duda está en el caso de Lingue.
-- **Atrasos:** un archivo que llega tarde sirve igual si pasa los controles. Queda en `recibido` y el motivo menciona el atraso.
-- **Horas:** el enunciado solo dice que la hora de recepción es de Chile. Supongo que las horas límite también lo son, incluso para Lingue.
-- **Primer día:** el 9 de noviembre no hay con qué comparar, así que acepto las posiciones si el archivo está completo y bien escrito. Cualquier otro día sin historia queda en `revisar`.
-- **Cantidades:** solo cambian por compras y ventas. En la realidad también podría haber traspasos o divisiones de acciones, y el programa los dejaría en `revisar`.
-- **Precios:** mando a `revisar` un cambio de más de 25% desde la última posición confiable, o una compra o venta con más de 10% de diferencia con el precio de la posición. Son límites iniciales que habría que ajustar con más historia. En estos cinco días ningún precio cambió más de 3%.
-- **"Al cierre del día":** el enunciado define así las posiciones, pero los archivos llegan la mañana de ese mismo día. Uso la fecha que trae cada archivo y le preguntaría a los bancos a qué cierre corresponde.
 
 ## Si esto funcionara todos los días
 
