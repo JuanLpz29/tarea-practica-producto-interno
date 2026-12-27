@@ -51,18 +51,17 @@ Para agregar un banco: crear su lector, sumarlo a `LECTORES` en `lectores/__init
 4. Si algo falla, el archivo completo queda en `revisar` y sus posiciones no se publican.
 5. Si llegan varias versiones, se usa la última recibida, solo si pasa los controles.
 
-## Supuestos
+Los supuestos detrás de estas reglas están en [`decisiones.md`](decisiones.md#mis-supuestos).
 
-- El 9 de noviembre de 2026 es el único día que se acepta sin comparar. Cualquier otro sin historia queda en `revisar`.
-- Las horas límite están en hora de Chile, igual que `recepcion.csv`.
-- `feriados.csv` cubre desde el 9 de noviembre de 2026 hasta el 1 de enero de 2027 y hay que actualizarlo. Fuentes: [Reserva Federal](https://federalreserve.gov/aboutthefed/k8.htm) para Estados Unidos; [CNN Chile](https://www.cnnchile.com/servicios/que-feriados-hay-en-2026-y-cuales-son-irrenunciables/) y [Canal 13](https://www.13.cl/programas/noticias-13/servicios/habra-feriado-bancario-este-2026-asi-funcionaran-los-bancos-el) para Chile.
+## Feriados
+
+`feriados.csv` cubre desde el 9 de noviembre de 2026 hasta el 1 de enero de 2027 y hay que actualizarlo. Fuentes: [Reserva Federal](https://federalreserve.gov/aboutthefed/k8.htm) para Estados Unidos; [CNN Chile](https://www.cnnchile.com/servicios/que-feriados-hay-en-2026-y-cuales-son-irrenunciables/) y [Canal 13](https://www.13.cl/programas/noticias-13/servicios/habra-feriado-bancario-este-2026-asi-funcionaran-los-bancos-el) para Chile.
 
 ## Límites conocidos
 
 - Back office no puede aprobar un archivo en `revisar` desde el programa: hay que recibir uno corregido.
 - Un banco nuevo no tiene historia, así que sus posiciones quedarían en `revisar`: falta una forma de aceptar su primer día.
 - Si llega una corrección de un día anterior, los días posteriores no se recalculan solos.
-- Los límites de 25% y 10% son un criterio inicial, no salen de datos históricos.
 
 ## Cómo usé la IA
 
