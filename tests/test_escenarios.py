@@ -3,6 +3,7 @@
     python3 -m unittest discover tests
 """
 import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -95,6 +96,21 @@ class Escenarios(unittest.TestCase):
         self.assertIn("CFISELVA", estados["CC_posiciones_13-11-2026.csv"]["motivo"])
         self.assertIn("debía tener 40 y trae 400", estados["lingue-positions-2026-11-13.json"]["motivo"])
         self.assertEqual(posiciones, [])
+
+    # Los comandos
+
+    def test_procesar_todos_da_lo_mismo_que_dia_por_dia(self):
+        por_dia, todos = self.tmp / "por_dia", self.tmp / "todos"
+        for carpeta in sorted((RAIZ / "dias").iterdir()):
+            if carpeta.is_dir():
+                self.comando("procesar.py", carpeta, "--salida", por_dia)
+        self.comando("procesar_todos.py", "--salida", todos)
+        contenido = lambda raiz: {p.relative_to(raiz): p.read_bytes() for p in raiz.rglob("*") if p.is_file()}
+        self.assertTrue(contenido(todos))
+        self.assertEqual(contenido(por_dia), contenido(todos))
+
+    def comando(self, programa, *argumentos):
+        subprocess.run([sys.executable, RAIZ / programa, *argumentos], check=True, capture_output=True)
 
     # Memoria
 

@@ -8,7 +8,7 @@ Requiere Python 3.9 o superior. No hay nada que instalar.
 
 ```
 python3 procesar.py dias/2026-11-09     # un día
-python3 procesar.py --todos             # todas las carpetas de dias/, en orden
+python3 procesar_todos.py               # todas las carpetas de dias/, en orden
 python3 -m unittest discover tests      # pruebas
 ```
 
@@ -21,6 +21,7 @@ Para un día nuevo, deja su carpeta en `dias/` y procésala. Los días van en or
 | Archivo | Qué hace |
 |---|---|
 | `procesar.py` | Sigue el recorrido completo de un día |
+| `procesar_todos.py` | Repite lo anterior para cada carpeta de `dias/`, en orden |
 | `lectores.py` | Un lector por banco. Si el formato no es el conocido, no adivina |
 | `reglas.py` | Decide si las posiciones son confiables |
 | `memoria.py` | Guarda lo de cada día en `salida/memoria/` y lee solo los anteriores |
