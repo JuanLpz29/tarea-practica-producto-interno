@@ -41,8 +41,8 @@
 
 ## Si esto funcionara todos los días
 
-Responde en tres o cuatro líneas cada una. No hay que programarlo.
+**1. Avisos.** Una tarea independiente del programa revisaría, poco después de las 09:00 (la última hora límite), si ya está el `estado` de hoy. Si no está, le escribe al equipo técnico. Tiene que ser independiente porque un programa caído no puede avisar que se cayó. Back office recibiría un resumen diario con lo que está en `falta` o `revisar`, que es lo único que le exige hacer algo. Lo `recibido` y lo `no_esperado` se consultan en la página, sin aviso.
 
-1. **Avisos:** si el programa no corre una mañana, ¿cómo se entera alguien? ¿Qué avisarías y qué no?
-2. **Permisos:** back office quiere aprobar un archivo que quedó en `revisar`. ¿Quién debería poder hacerlo y qué dejarías registrado?
-3. **Cambios:** publicas una versión nueva y al día siguiente los resultados salen mal. ¿Qué haces primero?
+**2. Permisos.** Delegaría la aprobación en personas designadas de back office, y lo más importante sería la trazabilidad: quién aprobó, cuándo, qué archivo, por qué motivo estaba en `revisar` y qué respondió el banco. Si las cantidades no cuadran, como los 400 MSFT del día 13, pediría una segunda aprobación. Aprobar no permite cambiar los datos ni sirve para el archivo del día siguiente. Hoy el programa no tiene esta función.
+
+**3. Cambios.** Lo primero es avisar a quienes usan los datos que no confíen en los de ese día. Después volvería a la versión que funcionaba y procesaría de nuevo desde el primer día afectado, en orden, porque cada día se compara con los anteriores. Con eso resuelto, compararía las salidas de ambas versiones para encontrar el error, y lo dejaría cubierto con una prueba antes de publicar otra vez.
