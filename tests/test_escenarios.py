@@ -13,6 +13,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ))
 from control.dia import procesar_dia  # noqa: E402
 
+LOS_CINCO = [f"2026-11-{d:02}" for d in range(9, 14)]
 LUNES = "2026-11-16"  # día inventado, posterior a los cinco de la tarea
 ALERCE_16 = """Fecha;Cuenta;Nemotécnico;Cantidad;Precio;Moneda
 16/11/2026;7001-1;COPEC;1.600;6.380,5;CLP
@@ -31,7 +32,8 @@ class Escenarios(unittest.TestCase):
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp())
         self.addCleanup(shutil.rmtree, self.tmp)
-        shutil.copytree(RAIZ / "dias", self.tmp / "dias")
+        for dia in LOS_CINCO:  # solo estos: dias/ puede tener carpetas nuevas
+            shutil.copytree(RAIZ / "dias" / dia, self.tmp / "dias" / dia)
         self.salida = self.tmp / "salida"
 
     def procesar(self, *dias):
@@ -40,7 +42,7 @@ class Escenarios(unittest.TestCase):
         return {e["archivo"] or (e["banco"], e["tipo"]): e for e in estados}, posiciones
 
     def los_cinco(self):
-        return self.procesar(*(f"2026-11-{d:02}" for d in range(9, 14)))
+        return self.procesar(*LOS_CINCO)
 
     def dia_nuevo(self, archivos):
         carpeta = self.tmp / "dias" / LUNES
@@ -85,7 +87,7 @@ class Escenarios(unittest.TestCase):
         self.assertEqual({p["fecha"] for p in posiciones}, {"2026-11-10", "2026-11-11"})
 
     def test_dia_12_archivo_antiguo_y_formato_nuevo(self):
-        estados, posiciones = self.procesar(*(f"2026-11-{d:02}" for d in range(9, 13)))
+        estados, posiciones = self.procesar(*LOS_CINCO[:4])
         self.assertEqual(estados["ALERCE_POS_20261112.csv"]["estado"], "revisar")
         self.assertEqual(estados["lingue-positions-2026-11-12.json"]["estado"], "revisar")
         self.assertEqual({p["banco"] for p in posiciones}, {"callecalle"})
